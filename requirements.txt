@@ -1,0 +1,18 @@
+# Core dependencies for tennis video processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Machine learning and computer vision
+ultralytics>=8.0.0
+supervision>=0.16.0
+
+# Progress bars and utilities
+tqdm>=4.65.0
+
+# Optional: For better video processing (if available)
+# ffmpeg-python>=0.2.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
