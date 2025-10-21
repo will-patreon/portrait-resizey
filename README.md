@@ -59,18 +59,6 @@ python portrait_cropper.py input.mp4 --output my_portrait_video.mp4
 - `numpy>=1.24.0`: Numerical computations
 - `tqdm>=4.65.0`: Progress bars
 
-## File Structure
-
-```
-portrait-resizey/
-├── portrait_cropper.py      # Main interactive portrait cropper
-├── utils.py                 # Utility functions
-├── requirements.txt         # Python dependencies
-├── input.mp4               # Sample input video
-├── yolov8n.pt             # YOLO model (if needed for future features)
-└── README.md              # This file
-```
-
 ## Examples
 
 ![Example of Portrait Cropping](example.png)
