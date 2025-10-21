@@ -73,6 +73,8 @@ portrait-resizey/
 
 ## Examples
 
+![Example of Portrait Cropping](example.png)
+
 ### Basic Portrait Cropping
 ```bash
 python portrait_cropper.py input.mp4
